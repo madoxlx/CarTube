@@ -1,0 +1,12 @@
+<resources>
+    <color name="bg">#0F0F0F</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="surface2">#2A2A2A</color>
+    <color name="text">#F1F1F1</color>
+    <color name="text2">#AAAAAA</color>
+    <color name="accent">#FF0033</color>
+    <color name="placeholder">#262626</color>
+    <color name="scrim">#80000000</color>
+    <color name="link">#3EA6FF</color>
+    <color name="focus">#FFFFFF</color>
+</resources>

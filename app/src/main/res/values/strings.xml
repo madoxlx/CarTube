@@ -1,0 +1,121 @@
+<resources>
+    <string name="app_name" translatable="false">CarTube</string>
+    <string name="search_hint">Search YouTube</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_playlists">Playlists</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="cat_all">All</string>
+    <string name="cat_music">Music</string>
+    <string name="cat_sports">Sports</string>
+    <string name="cat_gaming">Gaming</string>
+    <string name="cat_entertainment">Entertainment</string>
+    <string name="cat_comedy">Comedy</string>
+    <string name="cat_news">News</string>
+    <string name="cat_film">Film</string>
+    <string name="cat_tech">Tech</string>
+
+    <string name="filter_all">All</string>
+    <string name="filter_videos">Videos</string>
+    <string name="filter_playlists">Playlists</string>
+    <string name="filter_channels">Channels</string>
+
+    <string name="results_for">Results: %1$s</string>
+    <string name="history_title">Watch history</string>
+    <string name="favorites_title">Favorites · long-press any video to add it</string>
+    <string name="saved_playlists_title">Saved playlists · long-press any playlist to save it</string>
+    <string name="empty">Nothing here</string>
+    <string name="retry">Retry</string>
+    <string name="added_fav">Added to favorites</string>
+    <string name="removed_fav">Removed from favorites</string>
+    <string name="playlist_saved">Playlist saved</string>
+    <string name="playlist_removed">Playlist removed</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="set_language">Language: %1$s</string>
+    <string name="set_region">Country: %1$s</string>
+    <string name="set_autoplay">Autoplay next video: %1$s</string>
+    <string name="set_captions">Show captions automatically: %1$s</string>
+    <string name="set_suggestions">Search suggestions: %1$s</string>
+    <string name="clear_history">Clear watch history</string>
+    <string name="clear_searches">Clear search history</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+    <string name="close">Close</string>
+    <string name="cleared">Cleared</string>
+    <string name="choose_country">Choose country</string>
+    <string name="choose_language">Choose language</string>
+    <string name="lang_system">System default</string>
+    <string-array name="region_names">
+        <item>Egypt</item><item>Saudi Arabia</item><item>UAE</item><item>Kuwait</item><item>Morocco</item>
+        <item>Algeria</item><item>Iraq</item><item>Jordan</item><item>USA</item><item>UK</item>
+    </string-array>
+
+    <string name="live">LIVE</string>
+    <string name="views_b">%1$sB views</string>
+    <string name="views_m">%1$sM views</string>
+    <string name="views_k">%1$sK views</string>
+    <string name="views_n">%1$s views</string>
+    <string name="subs">%1$s subscribers</string>
+    <string name="num_b">%1$sB</string>
+    <string name="num_m">%1$sM</string>
+    <string name="num_k">%1$sK</string>
+    <plurals name="ago_min"><item quantity="one">%d minute ago</item><item quantity="other">%d minutes ago</item></plurals>
+    <plurals name="ago_hour"><item quantity="one">%d hour ago</item><item quantity="other">%d hours ago</item></plurals>
+    <plurals name="ago_day"><item quantity="one">%d day ago</item><item quantity="other">%d days ago</item></plurals>
+    <plurals name="ago_month"><item quantity="one">%d month ago</item><item quantity="other">%d months ago</item></plurals>
+    <plurals name="ago_year"><item quantity="one">%d year ago</item><item quantity="other">%d years ago</item></plurals>
+    <plurals name="video_count"><item quantity="one">%d video</item><item quantity="other">%d videos</item></plurals>
+
+    <string name="playlist">Playlist</string>
+    <string name="channel">Channel</string>
+    <string name="play_all">Play all</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="tab_videos">Videos</string>
+    <string name="tab_playlists">Playlists</string>
+
+    <string name="up_next">Up next</string>
+    <string name="channel_videos">Channel</string>
+    <string name="chapters">Chapters</string>
+    <string name="speed_title">Playback speed</string>
+    <string name="speed_normal">Normal</string>
+    <string name="loop_on">Repeat: on</string>
+    <string name="loop_off">Repeat: off</string>
+    <string name="shuffle_on">Shuffle: on</string>
+    <string name="shuffle_off">Shuffle: off</string>
+    <string name="seek_fwd">+%1$d s</string>
+    <string name="seek_back">-%1$d s</string>
+    <string name="err_embed">The owner of this video doesn\'t allow playing it outside YouTube</string>
+    <string name="err_not_found">This video was removed or doesn\'t exist</string>
+    <string name="err_html5">The player can\'t play this video (update Android System WebView)</string>
+    <string name="err_generic">Something went wrong while playing this video</string>
+    <string name="err_next_soon">Playing the next video in 4 seconds…</string>
+    <string name="open_youtube">Open in YouTube</string>
+    <string name="next_video">Next video</string>
+    <string name="no_app_link">No app can open this link</string>
+    <string name="unsupported_link">Unsupported link</string>
+
+    <string name="err_quota">YouTube\'s daily request limit was reached, try again tomorrow</string>
+    <string name="err_key">The API key is invalid</string>
+    <string name="err_forbidden">The API key isn\'t allowed (check its restrictions in Google Cloud)</string>
+    <string name="err_none">Nothing here</string>
+    <string name="err_http">YouTube error (%1$d)</string>
+    <string name="err_network">Can\'t connect to the internet</string>
+
+    <string name="cd_back">Back</string>
+    <string name="cd_clear">Clear</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_prev">Previous</string>
+    <string name="cd_next">Next</string>
+    <string name="cd_rewind">Back 10 seconds</string>
+    <string name="cd_forward">Forward 10 seconds</string>
+    <string name="cd_play_pause">Play / pause</string>
+    <string name="cd_fullscreen">Fullscreen</string>
+    <string name="cd_loop">Repeat</string>
+    <string name="cd_shuffle">Shuffle</string>
+    <string name="cd_favorite">Favorite</string>
+</resources>

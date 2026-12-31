@@ -1,0 +1,7 @@
+<resources>
+    <dimen name="radius">12dp</dimen>
+    <dimen name="radius_small">8dp</dimen>
+    <dimen name="focus_stroke">3dp</dimen>
+    <dimen name="detail_thumb_w">128dp</dimen>
+    <dimen name="detail_avatar">72dp</dimen>
+</resources>

@@ -1,0 +1,16 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:background="@drawable/item_bg" android:focusable="true" android:clickable="true"
+    android:gravity="center_horizontal" android:orientation="vertical" android:padding="12dp">
+    <ImageView android:id="@+id/avatar" android:layout_width="96dp" android:layout_height="96dp"
+        android:layout_marginTop="8dp" android:importantForAccessibility="no" />
+    <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" android:ellipsize="end" android:gravity="center" android:maxLines="2"
+        android:textColor="@color/text" android:textSize="15sp" android:textStyle="bold" />
+    <TextView android:id="@+id/meta" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="3dp" android:gravity="center" android:maxLines="2"
+        android:textColor="@color/text2" android:textSize="12sp" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+        android:layout_marginBottom="6dp" android:background="@drawable/badge" android:paddingStart="8dp" android:paddingEnd="8dp"
+        android:text="@string/channel" android:textColor="@color/text2" android:textSize="11sp" />
+</LinearLayout>

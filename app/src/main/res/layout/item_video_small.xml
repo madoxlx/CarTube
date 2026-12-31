@@ -1,0 +1,30 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:background="@drawable/item_bg" android:focusable="true" android:clickable="true"
+    android:orientation="horizontal" android:padding="6dp">
+
+    <com.cartube.app.RatioFrameLayout android:layout_width="140dp" android:layout_height="wrap_content">
+        <ImageView android:id="@+id/thumb"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:scaleType="centerCrop" android:importantForAccessibility="no" />
+        <TextView android:id="@+id/duration" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="bottom|end" android:layout_margin="4dp" android:background="@drawable/badge"
+            android:paddingStart="4dp" android:paddingEnd="4dp"
+            android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+        <ProgressBar android:id="@+id/watched" style="@android:style/Widget.ProgressBar.Horizontal"
+            android:layout_width="match_parent" android:layout_height="3dp" android:layout_gravity="bottom"
+            android:layout_marginStart="6dp" android:layout_marginEnd="6dp"
+            android:progressDrawable="@drawable/watched_progress" android:visibility="gone" />
+    </com.cartube.app.RatioFrameLayout>
+
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+        android:layout_marginStart="10dp" android:orientation="vertical">
+        <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:ellipsize="end" android:maxLines="2" android:textColor="@color/text" android:textSize="14sp"
+            android:textAlignment="viewStart" android:textDirection="firstStrong" />
+        <TextView android:id="@+id/meta" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="2dp" android:ellipsize="end" android:maxLines="2"
+            android:textAlignment="viewStart" android:textDirection="locale"
+            android:textColor="@color/text2" android:textSize="11sp" />
+    </LinearLayout>
+</LinearLayout>

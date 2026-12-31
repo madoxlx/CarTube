@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#000000" android:orientation="horizontal">
+
+    <!-- ================= PLAYER ================= -->
+    <FrameLayout android:id="@+id/playerBox"
+        android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="0.64"
+        android:background="#000000">
+
+        <com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView
+            android:id="@+id/youtube"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_gravity="center" android:focusable="false" android:descendantFocusability="blocksDescendants"
+            app:enableAutomaticInitialization="false" />
+
+        <!-- transparent layer: taps / double-taps, and holds remote focus while controls are hidden -->
+        <View android:id="@+id/touchLayer" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:focusable="true" android:focusableInTouchMode="false" />
+
+        <ProgressBar android:id="@+id/buffering" android:layout_width="56dp" android:layout_height="56dp"
+            android:layout_gravity="center" android:indeterminateTint="@color/accent" android:visibility="gone" />
+
+        <TextView android:id="@+id/seekHint" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center" android:background="@drawable/badge" android:padding="12dp"
+            android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold" android:visibility="gone" />
+
+        <!-- custom controls -->
+        <RelativeLayout android:id="@+id/controls"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:background="@drawable/controls_scrim" android:layoutDirection="ltr">
+
+            <!-- top bar follows the app language direction -->
+            <LinearLayout android:id="@+id/topBar" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_alignParentTop="true" android:gravity="center_vertical" android:orientation="horizontal"
+                android:layoutDirection="locale" android:padding="4dp">
+                <ImageButton android:id="@+id/back" style="@style/CtrlBtn" android:src="@drawable/ic_back"
+                    android:contentDescription="@string/cd_back" />
+                <TextView android:id="@+id/overlayTitle" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:ellipsize="end" android:maxLines="1"
+                    android:textAlignment="viewStart" android:textDirection="firstStrong"
+                    android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" />
+                <TextView android:id="@+id/speed" android:layout_width="wrap_content" android:layout_height="40dp"
+                    android:background="@drawable/pill_btn" android:focusable="true" android:gravity="center" android:minWidth="56dp"
+                    android:paddingStart="10dp" android:paddingEnd="10dp" android:text="1x"
+                    android:textColor="#FFFFFF" android:textStyle="bold" />
+                <ImageButton android:id="@+id/shuffle" style="@style/CtrlBtn" android:src="@drawable/ic_shuffle"
+                    android:contentDescription="@string/cd_shuffle" />
+                <ImageButton android:id="@+id/loop" style="@style/CtrlBtn" android:src="@drawable/ic_repeat"
+                    android:contentDescription="@string/cd_loop" />
+            </LinearLayout>
+
+            <!-- transport controls: always left-to-right, like every video player -->
+            <LinearLayout android:id="@+id/centerBar" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_centerInParent="true" android:gravity="center" android:orientation="horizontal">
+                <ImageButton android:id="@+id/prev" style="@style/CtrlBtn" android:src="@drawable/ic_prev"
+                    android:layout_marginEnd="12dp" android:contentDescription="@string/cd_prev" />
+                <ImageButton android:id="@+id/rewind" style="@style/CtrlBtn" android:src="@drawable/ic_rewind"
+                    android:layout_marginEnd="16dp" android:contentDescription="@string/cd_rewind" />
+                <ImageButton android:id="@+id/playPause" style="@style/CtrlBtn"
+                    android:layout_width="76dp" android:layout_height="76dp" android:padding="16dp"
+                    android:background="@drawable/big_play_bg" android:src="@drawable/ic_pause"
+                    android:contentDescription="@string/cd_play_pause" />
+                <ImageButton android:id="@+id/forward" style="@style/CtrlBtn" android:src="@drawable/ic_forward"
+                    android:layout_marginStart="16dp" android:contentDescription="@string/cd_forward" />
+                <ImageButton android:id="@+id/next" style="@style/CtrlBtn" android:src="@drawable/ic_next"
+                    android:layout_marginStart="12dp" android:contentDescription="@string/cd_next" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/bottomBar" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true" android:gravity="center_vertical"
+                android:orientation="horizontal" android:paddingStart="12dp" android:paddingEnd="4dp">
+                <TextView android:id="@+id/position" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0:00" android:textColor="#FFFFFF" android:textSize="13sp" />
+                <com.cartube.app.ChapterSeekBar android:id="@+id/seek" android:layout_width="0dp" android:layout_height="48dp"
+                    android:layout_weight="1" android:maxHeight="4dp" android:minHeight="4dp" android:focusable="true"
+                    android:progressDrawable="@drawable/seek_progress" android:thumb="@drawable/seek_thumb"
+                    android:splitTrack="false" />
+                <TextView android:id="@+id/duration" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0:00" android:textColor="#FFFFFF" android:textSize="13sp" />
+                <ImageButton android:id="@+id/fullscreen" style="@style/CtrlBtn" android:src="@drawable/ic_fullscreen"
+                    android:contentDescription="@string/cd_fullscreen" />
+            </LinearLayout>
+
+            <!-- seek preview: frame + time + chapter -->
+            <LinearLayout android:id="@+id/seekPreview" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_above="@id/bottomBar" android:layout_alignParentLeft="true" android:layout_marginBottom="2dp"
+                android:background="@drawable/preview_bg" android:gravity="center_horizontal" android:orientation="vertical"
+                android:padding="4dp" android:visibility="invisible">
+                <ImageView android:id="@+id/previewImage" android:layout_width="176dp" android:layout_height="99dp"
+                    android:scaleType="centerCrop" android:importantForAccessibility="no" />
+                <TextView android:id="@+id/previewChapter" android:layout_width="176dp" android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp" android:ellipsize="end" android:gravity="center" android:maxLines="1"
+                    android:textDirection="firstStrong" android:textColor="#FFFFFF" android:textSize="12sp" />
+                <TextView android:id="@+id/previewTime" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold" />
+            </LinearLayout>
+        </RelativeLayout>
+
+        <!-- error overlay -->
+        <LinearLayout android:id="@+id/errorBox" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:background="#E6000000" android:gravity="center" android:orientation="vertical"
+            android:padding="24dp" android:visibility="gone" android:clickable="true">
+            <TextView android:id="@+id/errorText" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:gravity="center" android:textColor="#FFFFFF" android:textSize="16sp" />
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:orientation="horizontal">
+                <TextView android:id="@+id/errorOpenYt" style="@style/ActionBtn" android:layout_height="44dp"
+                    android:text="@string/open_youtube" />
+                <TextView android:id="@+id/errorNext" style="@style/ActionBtn" android:layout_height="44dp"
+                    android:background="@drawable/action_btn" android:text="@string/next_video" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- ================= INFO + UP NEXT ================= -->
+    <LinearLayout android:id="@+id/sidePanel"
+        android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="0.36"
+        android:background="@color/bg" android:orientation="vertical" android:padding="10dp">
+
+        <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:ellipsize="end" android:maxLines="3" android:textColor="@color/text"
+            android:textAlignment="viewStart" android:textDirection="firstStrong"
+            android:textSize="16sp" android:textStyle="bold" />
+        <TextView android:id="@+id/meta" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="2dp" android:textAlignment="viewStart" android:textColor="@color/text2" android:textSize="12sp" android:textDirection="locale" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView android:id="@+id/channel" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:background="@drawable/focus_ring" android:focusable="true"
+                android:ellipsize="end" android:maxLines="1" android:padding="8dp"
+                android:textAlignment="viewStart" android:textDirection="firstStrong"
+                android:textColor="@color/text" android:textSize="14sp" android:textStyle="bold" />
+            <ImageButton android:id="@+id/favorite" style="@style/CtrlBtn" android:layout_width="44dp"
+                android:layout_height="44dp" android:padding="10dp" android:src="@drawable/ic_favorite_border"
+                android:contentDescription="@string/cd_favorite" />
+            <ImageButton android:id="@+id/openYt" style="@style/CtrlBtn" android:layout_width="44dp"
+                android:layout_height="44dp" android:padding="10dp" android:src="@drawable/ic_open"
+                android:contentDescription="@string/open_youtube" />
+        </LinearLayout>
+
+        <TextView android:id="@+id/description" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/chip_bg" android:ellipsize="end" android:focusable="true" android:maxLines="3"
+            android:padding="8dp" android:textAlignment="viewStart" android:textDirection="firstStrong"
+            android:textColor="@color/text2" android:textSize="12sp" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:orientation="horizontal">
+            <TextView android:id="@+id/tabQueue" style="@style/Tab" android:text="@string/up_next" />
+            <TextView android:id="@+id/tabChannel" style="@style/Tab" android:text="@string/channel_videos" />
+            <TextView android:id="@+id/tabChapters" style="@style/Tab" android:text="@string/chapters" android:visibility="gone" />
+        </LinearLayout>
+
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:layout_marginTop="6dp">
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/upNext"
+                android:layout_width="match_parent" android:layout_height="match_parent"
+                android:descendantFocusability="afterDescendants" />
+            <ProgressBar android:id="@+id/listProgress" android:layout_width="40dp" android:layout_height="40dp"
+                android:layout_gravity="center" android:indeterminateTint="@color/accent" android:visibility="gone" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

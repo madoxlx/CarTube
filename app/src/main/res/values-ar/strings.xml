@@ -1,0 +1,120 @@
+<resources>
+    <string name="search_hint">ابحث في يوتيوب</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_playlists">القوائم</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="cat_all">الكل</string>
+    <string name="cat_music">موسيقى</string>
+    <string name="cat_sports">رياضة</string>
+    <string name="cat_gaming">ألعاب</string>
+    <string name="cat_entertainment">ترفيه</string>
+    <string name="cat_comedy">كوميديا</string>
+    <string name="cat_news">أخبار</string>
+    <string name="cat_film">أفلام</string>
+    <string name="cat_tech">تكنولوجيا</string>
+
+    <string name="filter_all">الكل</string>
+    <string name="filter_videos">فيديوهات</string>
+    <string name="filter_playlists">قوائم تشغيل</string>
+    <string name="filter_channels">قنوات</string>
+
+    <string name="results_for">نتائج البحث: %1$s</string>
+    <string name="history_title">سجل المشاهدة</string>
+    <string name="favorites_title">المفضلة · اضغط مطولاً على أي فيديو لإضافته</string>
+    <string name="saved_playlists_title">القوائم المحفوظة · اضغط مطولاً على أي قائمة لحفظها</string>
+    <string name="empty">لا توجد نتائج</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="added_fav">اتضاف للمفضلة</string>
+    <string name="removed_fav">اتشال من المفضلة</string>
+    <string name="playlist_saved">القائمة اتحفظت</string>
+    <string name="playlist_removed">القائمة اتشالت</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="set_language">اللغة: %1$s</string>
+    <string name="set_region">الدولة: %1$s</string>
+    <string name="set_autoplay">تشغيل الفيديو التالي تلقائياً: %1$s</string>
+    <string name="set_captions">إظهار الترجمة تلقائياً: %1$s</string>
+    <string name="set_suggestions">اقتراحات البحث: %1$s</string>
+    <string name="clear_history">مسح سجل المشاهدة</string>
+    <string name="clear_searches">مسح سجل البحث</string>
+    <string name="on">مفعّل</string>
+    <string name="off">متوقف</string>
+    <string name="close">إغلاق</string>
+    <string name="cleared">تم المسح</string>
+    <string name="choose_country">اختار الدولة</string>
+    <string name="choose_language">اختار اللغة</string>
+    <string name="lang_system">لغة الجهاز</string>
+    <string-array name="region_names">
+        <item>مصر</item><item>السعودية</item><item>الإمارات</item><item>الكويت</item><item>المغرب</item>
+        <item>الجزائر</item><item>العراق</item><item>الأردن</item><item>أمريكا</item><item>بريطانيا</item>
+    </string-array>
+
+    <string name="live">مباشر</string>
+    <string name="views_b">%1$s مليار مشاهدة</string>
+    <string name="views_m">%1$s مليون مشاهدة</string>
+    <string name="views_k">%1$s ألف مشاهدة</string>
+    <string name="views_n">%1$s مشاهدة</string>
+    <string name="subs">%1$s مشترك</string>
+    <string name="num_b">%1$s مليار</string>
+    <string name="num_m">%1$s مليون</string>
+    <string name="num_k">%1$s ألف</string>
+    <plurals name="ago_min"><item quantity="other">منذ %d دقيقة</item></plurals>
+    <plurals name="ago_hour"><item quantity="other">منذ %d ساعة</item></plurals>
+    <plurals name="ago_day"><item quantity="other">منذ %d يوم</item></plurals>
+    <plurals name="ago_month"><item quantity="other">منذ %d شهر</item></plurals>
+    <plurals name="ago_year"><item quantity="other">منذ %d سنة</item></plurals>
+    <plurals name="video_count"><item quantity="other">%d فيديو</item></plurals>
+
+    <string name="playlist">قائمة تشغيل</string>
+    <string name="channel">قناة</string>
+    <string name="play_all">تشغيل الكل</string>
+    <string name="shuffle">عشوائي</string>
+    <string name="save">حفظ</string>
+    <string name="saved">محفوظة</string>
+    <string name="tab_videos">الفيديوهات</string>
+    <string name="tab_playlists">قوائم التشغيل</string>
+
+    <string name="up_next">التالي</string>
+    <string name="channel_videos">القناة</string>
+    <string name="chapters">الفصول</string>
+    <string name="speed_title">سرعة التشغيل</string>
+    <string name="speed_normal">عادي</string>
+    <string name="loop_on">تكرار الفيديو: مفعّل</string>
+    <string name="loop_off">تكرار الفيديو: متوقف</string>
+    <string name="shuffle_on">تشغيل عشوائي: مفعّل</string>
+    <string name="shuffle_off">تشغيل عشوائي: متوقف</string>
+    <string name="seek_fwd">+%1$d ث</string>
+    <string name="seek_back">-%1$d ث</string>
+    <string name="err_embed">صاحب الفيديو مانع تشغيله خارج يوتيوب</string>
+    <string name="err_not_found">الفيديو غير موجود أو محذوف</string>
+    <string name="err_html5">المشغّل مش قادر يشغل الفيديو ده (حدّث Android System WebView)</string>
+    <string name="err_generic">حصل خطأ في تشغيل الفيديو</string>
+    <string name="err_next_soon">هيتشغل اللي بعده بعد 4 ثواني…</string>
+    <string name="open_youtube">افتح في يوتيوب</string>
+    <string name="next_video">الفيديو التالي</string>
+    <string name="no_app_link">مفيش تطبيق يفتح الرابط</string>
+    <string name="unsupported_link">رابط غير مدعوم</string>
+
+    <string name="err_quota">انتهى الحد اليومي لطلبات يوتيوب، جرّب بكرة</string>
+    <string name="err_key">مفتاح الـ API غير صالح</string>
+    <string name="err_forbidden">مفتاح الـ API غير مسموح له (راجع القيود في Google Cloud)</string>
+    <string name="err_none">لا يوجد محتوى هنا</string>
+    <string name="err_http">خطأ من يوتيوب (%1$d)</string>
+    <string name="err_network">تعذر الاتصال بالإنترنت</string>
+
+    <string name="cd_back">رجوع</string>
+    <string name="cd_clear">مسح</string>
+    <string name="cd_search">بحث</string>
+    <string name="cd_prev">السابق</string>
+    <string name="cd_next">التالي</string>
+    <string name="cd_rewind">رجوع 10 ثواني</string>
+    <string name="cd_forward">تقديم 10 ثواني</string>
+    <string name="cd_play_pause">تشغيل / إيقاف</string>
+    <string name="cd_fullscreen">ملء الشاشة</string>
+    <string name="cd_loop">تكرار</string>
+    <string name="cd_shuffle">عشوائي</string>
+    <string name="cd_favorite">المفضلة</string>
+</resources>
